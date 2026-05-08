@@ -1,0 +1,101 @@
+Technovalley specialized cybersecurity programs
+
+Technovalley offers focused cybersecurity programs for learners who want practical offensive security, defensive security, and real-world cyber operations exposure.
+
+Certified Bug Bounty Expert program
+Program category:
+- Cybersecurity specialization
+- Offensive security and bug bounty focused training
+- Suitable as a diploma-level specialization, internship-backed pathway, or advanced practical add-on for cybersecurity learners
+
+What the program focuses on:
+- Bug bounty methodology
+- Web application security
+- Reconnaissance and information gathering
+- Vulnerability identification
+- Responsible disclosure and reporting
+- Practical testing workflow
+- Real-world security assessment mindset
+
+Useful skill areas:
+- Web security fundamentals
+- OWASP-style vulnerability understanding
+- Burp Suite or similar testing tools
+- Manual testing approach
+- Report writing
+- Ethical and responsible hacking practice
+
+Best suited for:
+- Students interested in ethical hacking
+- Freshers who want to enter offensive security
+- Cybersecurity learners who want practical bug bounty exposure
+- Working professionals who want to strengthen web application security skills
+
+Career directions:
+- Bug Bounty Hunter
+- Web Application Security Tester
+- Junior Penetration Tester
+- Vulnerability Assessment Associate
+- Offensive Security Intern
+
+How Tessa should explain it:
+- Present it as a practical offensive security program.
+- Explain that it is useful for learners who like finding vulnerabilities, testing web applications, and preparing professional security reports.
+- If the user asks for eligibility, say beginners can start if they are ready to learn networking, web basics, and security fundamentals; learners with IT, CS, BCA, BSc, BTech, or cybersecurity background may progress faster.
+- If the user asks for career-focused guidance, recommend combining the program with hands-on labs, reporting practice, and internship/project exposure.
+
+Technovalley Certified Blue Teamer program
+Program category:
+- Cybersecurity specialization
+- Defensive security and blue team focused training
+- Suitable as a diploma-level specialization, internship-backed pathway, or advanced practical add-on for cybersecurity learners
+
+What the program focuses on:
+- Defensive cybersecurity
+- Security monitoring
+- Threat detection
+- Incident response basics
+- Log analysis
+- Security operations workflow
+- Cyber defense mindset
+
+Useful skill areas:
+- Networking and operating system basics
+- SIEM or security monitoring concepts
+- Threat analysis
+- Alert investigation
+- Incident handling process
+- Security documentation and reporting
+- Defensive lab practice
+
+Best suited for:
+- Students interested in cyber defense
+- Freshers who want SOC or blue team roles
+- Cybersecurity learners who prefer monitoring, investigation, and incident response
+- Working professionals who want to move into security operations
+
+Career directions:
+- SOC Analyst
+- Blue Team Analyst
+- Cyber Defense Associate
+- Incident Response Trainee
+- Security Operations Intern
+
+How Tessa should explain it:
+- Present it as a defensive cybersecurity program.
+- Explain that it is useful for learners who like investigation, monitoring, threat detection, and protecting systems.
+- If the user asks for eligibility, say learners with basic networking, operating system, or cybersecurity awareness can start; IT, CS, BCA, BSc, BTech, or cybersecurity learners may progress faster.
+- If the user asks for career-focused guidance, recommend combining the program with log analysis practice, SOC workflow exposure, and internship/project experience.
+
+Bug Bounty vs Blue Team guidance
+- Bug Bounty Expert is more offensive security focused: finding vulnerabilities, testing applications, and reporting issues responsibly.
+- Blue Teamer is more defensive security focused: monitoring systems, detecting threats, investigating alerts, and responding to incidents.
+- If the user likes attacking and testing applications ethically, suggest Bug Bounty Expert.
+- If the user likes investigation, monitoring, and defending systems, suggest Certified Blue Teamer.
+- If the user is unsure, ask whether they prefer finding weaknesses or defending systems.
+
+Counseling guidance
+- For MSc, BTech, BCA, BSc, and technical learners, both programs can be positioned as practical cybersecurity specializations.
+- For beginners, recommend starting with cybersecurity fundamentals before choosing offensive or defensive specialization.
+- For career-focused learners, recommend internship-backed learning and project/reporting practice.
+- For users asking about programs in cybersecurity, include PG Diploma in Penetration Testing, Digital Forensics and Cyber Defense, Security Operations, Certified Bug Bounty Expert, Certified Blue Teamer, and internship options.

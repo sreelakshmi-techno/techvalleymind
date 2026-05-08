@@ -1,0 +1,147 @@
+Technovalley domain-wise training programs
+
+Technovalley offers professional training paths across advanced technology domains. Each domain can be explained through PG-level programs, diploma programs, and internship programs. Responses should guide learners based on qualification, interest, and career goal.
+
+Artificial Intelligence domain
+PG-level programs:
+- PG Diploma in Artificial Intelligence
+- Advanced Artificial Intelligence and Machine Learning
+- AI with Machine Learning, Deep Learning, NLP, Computer Vision, Time Series Analysis, and project work
+
+Diploma programs:
+- Diploma in Artificial Intelligence and Machine Learning
+- Python for AI, statistics and probability, machine learning basics, deep learning introduction, NLP basics, computer vision basics, and practical mini-projects
+
+Internship programs:
+- Artificial Intelligence internship
+- Machine Learning internship
+- Project-based AI internship with model building, data handling, documentation, and portfolio preparation
+
+Best suited for:
+- MSc, BTech, BCA, BSc students
+- Freshers who want AI career exposure
+- Working professionals looking to upskill into AI roles
+
+Career directions:
+- AI Engineer
+- Machine Learning Engineer
+- Data Scientist
+- Deep Learning Associate
+- AI Research Assistant
+
+Data Science domain
+PG-level programs:
+- PG-level Data Science with Machine Learning
+- Big Data Analytics
+- Data analytics, Python, statistics, machine learning, visualization, and real-world data projects
+
+Diploma programs:
+- Diploma in Data Science
+- Python, SQL, Excel or BI basics, statistics, data cleaning, visualization, and beginner machine learning
+
+Internship programs:
+- Data Science internship
+- Data Analytics internship
+- Real dataset analysis, dashboard creation, machine learning mini-projects, and case-study based portfolio work
+
+Career directions:
+- Data Analyst
+- Data Scientist
+- Business Analyst
+- Machine Learning Associate
+
+Cybersecurity domain
+PG-level programs:
+- PG Diploma in Penetration Testing
+- Digital Forensics and Cyber Defense
+- Security Operations
+- Advanced cybersecurity, ethical hacking, network security, incident handling, and lab-based security practice
+
+Diploma programs:
+- Diploma in Cybersecurity
+- Networking basics, Linux basics, web security, ethical hacking fundamentals, security tools, and practical labs
+
+Internship programs:
+- Cybersecurity internship
+- Ethical hacking internship
+- Security operations internship with vulnerability analysis, reporting practice, and guided security projects
+
+Career directions:
+- Cybersecurity Analyst
+- Penetration Tester
+- SOC Analyst
+- Digital Forensics Associate
+
+Full Stack Development domain
+PG-level programs:
+- PG-level Full Stack Development
+- Frontend, backend, database, API development, deployment, and project architecture
+
+Diploma programs:
+- Diploma in Full Stack Development
+- HTML, CSS, JavaScript, React basics, backend fundamentals, database integration, and application building
+
+Internship programs:
+- Full Stack Development internship
+- Web development internship with real-style application development, API integration, debugging, and deployment practice
+
+Career directions:
+- Full Stack Developer
+- Frontend Developer
+- Backend Developer
+- Web Application Developer
+
+Python Programming domain
+PG-level programs:
+- Advanced Python programming path
+- Python for automation, APIs, databases, data handling, and project-based application development
+
+Diploma programs:
+- Diploma in Python Programming
+- Python fundamentals, problem solving, file handling, database basics, and beginner projects
+
+Internship programs:
+- Python internship
+- Python automation internship with scripting tasks, small application development, and portfolio project support
+
+Career directions:
+- Python Developer
+- Automation Developer
+- Junior Software Developer
+- Data Support Associate
+
+Digital Marketing domain
+PG-level programs:
+- PG-level Digital Marketing
+- SEO, performance marketing, analytics, content strategy, campaign planning, and marketing automation
+
+Diploma programs:
+- Diploma in Digital Marketing
+- SEO basics, social media marketing, advertising fundamentals, content marketing, and analytics basics
+
+Internship programs:
+- Digital Marketing internship
+- Campaign execution, content planning, analytics reporting, and practical digital marketing tasks
+
+Career directions:
+- Digital Marketing Executive
+- SEO Analyst
+- Social Media Executive
+- Performance Marketing Associate
+
+Common training benefits across Technovalley programs
+- Hands-on practical training
+- Real-world projects
+- Internship opportunities
+- Career guidance
+- Placement assistance
+- Resume and interview preparation
+- Communication skill support
+- Personality development support
+
+Counseling guidance
+- If a user asks about programs in a domain, explain PG-level, diploma, and internship options in that domain.
+- If the user has an MSc or BTech background, recommend PG-level or internship-backed paths for deeper project exposure.
+- If the user is a beginner, recommend diploma-level training before advanced specialization.
+- If the user wants career-focused guidance, recommend project-heavy training and internships.
+- If the user wants research-focused guidance in AI or Data Science, recommend advanced AI, deep learning, data science, and project/research exposure.

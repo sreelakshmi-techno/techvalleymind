@@ -1,0 +1,19 @@
+Artificial Intelligence & Machine Learning Program:
+
+Duration: 125 hours
+
+Key Topics Covered:
+- Python Programming
+- Statistics & Probability
+- Machine Learning Algorithms
+- Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Time Series Analysis
+
+Tools Covered:
+- Python, NumPy, Pandas
+- TensorFlow, PyTorch
+- OpenCV
+
+Includes a capstone project and real-world applications.

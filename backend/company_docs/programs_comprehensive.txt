@@ -1,0 +1,440 @@
+================================================================================
+TECHNOVALLEY SOFTWARE INDIA - COMPREHENSIVE PROGRAMS GUIDE
+================================================================================
+
+Company Name: Technovalley Software India Private Limited
+Established: 2016
+Headquarters: Kochi, India
+Service Regions: India, Middle East, Africa
+
+================================================================================
+ARTIFICIAL INTELLIGENCE
+================================================================================
+
+PROGRAM TYPES:
+1. PG Diploma in Artificial Intelligence
+2. Diploma in AI and Machine Learning
+3. AI Internship Program
+
+PG DIPLOMA - AI
+Duration: 6-9 months
+Target: Graduates, professionals seeking advanced knowledge
+Curriculum:
+- Advanced AI and Machine Learning algorithms
+- Deep Learning with neural networks
+- Natural Language Processing (NLP)
+- Computer Vision and Image Processing
+- Time Series Analysis and Forecasting
+- Real-world AI projects and case studies
+- Industry-focused capstone project
+Career Outcomes: AI Engineer, Machine Learning Engineer, Data Scientist, AI Researcher
+Salary Range: ₹8-15 LPA
+
+DIPLOMA - AI AND MACHINE LEARNING
+Duration: 4-6 months
+Target: Students, career switchers with basic tech knowledge
+Curriculum:
+- Python fundamentals for AI
+- Statistics and Mathematics for ML
+- Machine Learning basics
+- Supervised and Unsupervised Learning
+- Introduction to Deep Learning
+- NLP basics
+- Computer Vision introduction
+- Mini-projects and portfolio building
+Career Outcomes: Junior ML Developer, Data Analyst, AI Support Engineer
+Salary Range: ₹3-6 LPA
+
+AI INTERNSHIP
+Duration: 3 months
+Target: Students, freshers, portfolio building
+Focus:
+- Hands-on model development
+- Real dataset handling and preprocessing
+- ML pipeline creation
+- Documentation and reporting
+- Portfolio project completion
+- Mentorship-based learning
+Career Path: Bridge to full-time AI roles
+
+================================================================================
+DATA SCIENCE
+================================================================================
+
+PROGRAM TYPES:
+1. PG Data Science Program
+2. Diploma in Data Science
+3. Data Science Internship
+
+PG DATA SCIENCE
+Duration: 6-9 months
+Target: Graduates, career switchers
+Curriculum:
+- Advanced statistics and probability
+- Machine Learning and algorithms
+- Big Data Analytics
+- SQL and database management
+- Python for data processing (Pandas, NumPy)
+- Data visualization (Tableau, Power BI)
+- Predictive modeling
+- Real-world data projects
+Career Outcomes: Data Scientist, Data Analyst, Analytics Engineer, Business Analyst
+Salary Range: ₹7-14 LPA
+
+DIPLOMA - DATA SCIENCE
+Duration: 4-6 months
+Target: Students, beginners in data
+Curriculum:
+- Python fundamentals
+- SQL basics and databases
+- Excel for data analysis
+- Business Intelligence introduction
+- Data cleaning and preprocessing
+- Data visualization basics
+- Beginner machine learning
+- Mini data projects
+Career Outcomes: Junior Data Analyst, Data Technician, BI Developer
+Salary Range: ₹3-5 LPA
+
+DATA SCIENCE INTERNSHIP
+Duration: 3 months
+Target: Students, freshers
+Focus:
+- Real dataset analysis
+- Dashboard creation
+- ML mini-projects
+- Case-study based learning
+- Analytics reporting
+- Portfolio building
+
+================================================================================
+CYBERSECURITY
+================================================================================
+
+PROGRAM TYPES:
+1. PG Diploma in Penetration Testing & Cyber Defense
+2. Diploma in Cybersecurity
+3. Certified Bug Bounty Expert
+4. Certified Blue Teamer
+5. Cybersecurity Internship
+
+PG DIPLOMA - CYBERSECURITY
+Duration: 6-9 months
+Target: IT professionals, graduates
+Curriculum:
+- Advanced network security
+- Penetration testing methodologies
+- Digital forensics
+- Incident response
+- Cryptography and encryption
+- Security operations center (SOC) concepts
+- Ethical hacking advanced topics
+- Lab-based security practice
+- Real-world security projects
+Career Outcomes: Penetration Tester, Security Analyst, Ethical Hacker, Forensics Specialist
+Salary Range: ₹8-16 LPA
+
+DIPLOMA - CYBERSECURITY
+Duration: 4-6 months
+Target: Students, IT enthusiasts
+Curriculum:
+- Networking fundamentals
+- Linux basics and commands
+- Web security and OWASP
+- Security tools and frameworks
+- Vulnerability assessment
+- Security best practices
+- Bug bounty introduction
+- Lab exercises and CTF challenges
+Career Outcomes: Junior Security Analyst, IT Support Security, Security Technician
+Salary Range: ₹3-6 LPA
+
+CERTIFIED BUG BOUNTY EXPERT
+Duration: 3-4 months
+Target: Security enthusiasts, ethical hackers
+Focus:
+- Bug bounty methodology
+- Web application security testing
+- Reconnaissance techniques
+- Vulnerability identification
+- Professional report writing
+- Responsible disclosure
+- Real-world testing workflows
+- Platform guidance (HackerOne, Bugcrowd, etc.)
+Career Path: Bug Bounty Hunter, Web Security Tester, Security Researcher
+Earning Potential: ₹1-10+ LPA (based on findings)
+
+CERTIFIED BLUE TEAMER
+Duration: 3-4 months
+Target: Security defenders, SOC aspirants
+Focus:
+- Defensive security mindset
+- Security monitoring setup
+- Threat detection and analysis
+- Log analysis and interpretation
+- Incident response procedures
+- Security operations workflow
+- Detection engineering basics
+- Lab-based defense scenarios
+Career Outcomes: SOC Analyst, Blue Team Analyst, Cyber Defense Associate
+Salary Range: ₹4-8 LPA
+
+CYBERSECURITY INTERNSHIP
+Duration: 3 months
+Focus:
+- Vulnerability assessment practice
+- Log analysis and SIEM tools
+- Incident response procedures
+- Security project participation
+- Report writing practice
+- Team mentorship
+
+================================================================================
+FULL STACK DEVELOPMENT
+================================================================================
+
+PROGRAM TYPES:
+1. PG Full Stack Development
+2. Diploma in Full Stack Development
+3. Full Stack Internship
+
+PG FULL STACK
+Duration: 6-9 months
+Target: Graduates, developers seeking advanced skills
+Curriculum:
+- Frontend: React, Vue.js advanced concepts
+- Backend: Node.js, Python, Java frameworks
+- Database: SQL, NoSQL, database design
+- API development and REST principles
+- Microservices architecture
+- Deployment and DevOps basics
+- Cloud platforms (AWS, Azure)
+- Full-stack project development
+- Agile methodologies
+Career Outcomes: Full Stack Developer, Senior Developer, Tech Lead
+Salary Range: ₹8-15 LPA
+
+DIPLOMA - FULL STACK
+Duration: 4-6 months
+Target: Students, career switchers
+Curriculum:
+- HTML5, CSS3, JavaScript fundamentals
+- React basics and state management
+- Backend fundamentals (Node.js/Python)
+- REST API creation
+- SQL and database basics
+- Frontend-backend integration
+- Git and version control
+- Simple full-stack project
+Career Outcomes: Junior Full Stack Developer, Frontend Developer, Web Developer
+Salary Range: ₹3-6 LPA
+
+FULL STACK INTERNSHIP
+Duration: 3 months
+Focus:
+- Real application development
+- API integration
+- Database management
+- Debugging and testing
+- Deployment practice
+- Code collaboration
+- Portfolio project building
+
+================================================================================
+PYTHON PROGRAMMING
+================================================================================
+
+PROGRAM TYPES:
+1. Advanced Python Programming
+2. Diploma in Python
+3. Python Internship
+
+ADVANCED PYTHON
+Duration: 6-9 months
+Target: Developers, professionals
+Curriculum:
+- Python advanced concepts
+- OOP and design patterns
+- Automation scripting
+- API development
+- Database integration
+- Testing and debugging
+- Performance optimization
+- Project-based learning
+Career Outcomes: Python Developer, Automation Engineer, DevOps Engineer
+Salary Range: ₹6-12 LPA
+
+DIPLOMA - PYTHON
+Duration: 4-6 months
+Target: Beginners, students
+Curriculum:
+- Python fundamentals
+- Data types and structures
+- Functions and modules
+- File handling
+- Object-oriented programming basics
+- Database basics
+- Error handling
+- Beginner projects
+Career Outcomes: Junior Python Developer, Automation Technician
+Salary Range: ₹2-4 LPA
+
+PYTHON INTERNSHIP
+Duration: 3 months
+Focus:
+- Scripting tasks
+- Small application development
+- Code best practices
+- Portfolio project support
+- Real-world problem solving
+
+================================================================================
+DIGITAL MARKETING
+================================================================================
+
+PROGRAM TYPES:
+1. PG Digital Marketing
+2. Diploma in Digital Marketing
+3. Digital Marketing Internship
+
+PG DIGITAL MARKETING
+Duration: 6-9 months
+Target: Marketing professionals, graduates
+Curriculum:
+- SEO (Search Engine Optimization) advanced
+- SEM and PPC campaigns
+- Social Media marketing strategy
+- Content marketing
+- Email marketing automation
+- Analytics and reporting (Google Analytics)
+- Marketing automation tools
+- Campaign management
+- Business growth strategies
+Career Outcomes: Digital Marketing Manager, SEO Specialist, Campaign Manager
+Salary Range: ₹6-12 LPA
+
+DIPLOMA - DIGITAL MARKETING
+Duration: 4-6 months
+Target: Students, career switchers
+Curriculum:
+- SEO fundamentals
+- Social media marketing basics
+- Google Ads introduction
+- Content strategy
+- Email marketing
+- Analytics basics
+- Keyword research
+- Mini-campaigns and projects
+Career Outcomes: Junior Digital Marketer, Social Media Executive, Content Writer
+Salary Range: ₹2-4 LPA
+
+DIGITAL MARKETING INTERNSHIP
+Duration: 3 months
+Focus:
+- Campaign execution
+- Content creation and planning
+- Analytics reporting
+- Social media management
+- Marketing task execution
+- Performance tracking
+
+================================================================================
+ADMISSION PROCESS
+================================================================================
+
+1. Online Registration
+   - Visit Technovalley website
+   - Fill enrollment form
+   - Share educational background
+
+2. Eligibility Verification
+   - Academic qualification check
+   - Background review
+   - Career goal assessment
+
+3. Program Recommendation
+   - Based on qualifications and goals
+   - One-on-one counseling
+   - Program suitability discussion
+
+4. Fee Structure and Payment
+   - Transparent fee breakdown
+   - Payment plan options
+   - Installment facilities available
+
+5. Course Onboarding
+   - Login credentials provided
+   - Curriculum access
+   - Mentorship assignment
+   - Peer community access
+
+================================================================================
+CAREER SUPPORT
+================================================================================
+
+Technovalley provides:
+- Resume review and optimization
+- Mock interview sessions
+- LinkedIn profile enhancement
+- Job referral support
+- Alumni networking
+- Career counseling
+- Industry connection assistance
+
+Career success depends on:
+- Active participation in programs
+- Project portfolio building
+- Practical hands-on experience
+- Continuous learning mindset
+- Networking with industry professionals
+
+================================================================================
+FEES & PAYMENT
+================================================================================
+
+General Fee Structure:
+- PG Programs: ₹50,000 - ₹80,000
+- Diploma Programs: ₹25,000 - ₹40,000
+- Internship Programs: ₹15,000 - ₹25,000
+- Specialized Programs: ₹20,000 - ₹35,000
+
+Payment Options:
+- Full payment upfront (discount available)
+- 2-part installments
+- 3-part installments
+- Flexible payment plans on request
+
+Scholarships:
+- Referral discounts
+- Early bird discounts
+- Group enrollment discounts
+- Merit-based scholarships
+
+================================================================================
+CONTACT & REGISTRATION
+================================================================================
+
+Website: www.technovalley.in
+Email: admissions@technovalley.in
+Phone: +91-XXXX-XXXX-XXX
+
+Serve Locations:
+- India: Pan-India online programs
+- Middle East: Middle East region support
+- Africa: Africa region support
+
+Online Programs:
+- Self-paced learning
+- Live instructor support
+- Community-based learning
+- Flexible scheduling
+- Lifetime course access
+
+Offline Programs (Kochi):
+- Classroom training
+- Lab-based practical sessions
+- Direct mentorship
+- Peer networking
+- Physical infrastructure access
+
+================================================================================
